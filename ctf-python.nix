@@ -6,9 +6,9 @@
 
 python3.withPackages (
   ps: with ps; [
-    # angr is currently broken
+    # claripy has been merged into angr, and angr fails to build on 26.11
+    # (incompatible with pycparser 3). Re-add angr once it builds again.
     # angr
-    claripy
     gmpy2
     ipython
     numpy
