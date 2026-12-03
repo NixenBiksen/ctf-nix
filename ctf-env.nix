@@ -46,21 +46,20 @@ pkgs.buildFHSEnv {
       fontconfig
       freetype
       glib
-      xorg.libICE
-      xorg.libSM
-      xorg.libX11
-      xorg.libXcursor
-      xorg.libXrandr
-      xorg.libXi
-      xorg.libXext
-      xorg.libXrender
-      xorg.libXft
+      libice
+      libsm
+      libx11
+      libxcursor
+      libxrandr
+      libxi
+      libxext
+      libxrender
+      libxft
       openal
       SDL
       gtk3
       gtk3-x11
       zlib
-      libpng12
       SDL2
       fuse
     ]);
